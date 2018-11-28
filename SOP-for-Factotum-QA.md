@@ -1,4 +1,4 @@
-Standard Operating Procedure for Completing QA of Extracted Text in Factotum
+**Standard Operating Procedure for Completing QA of Extracted Text in Factotum**
 
 _General note as you are doing QA and looking at documents in general – we ALWAYS are interested in UPC codes, so if you ever see that a set of documents includes UPC codes we have not extracted, please let us know!_  
 
