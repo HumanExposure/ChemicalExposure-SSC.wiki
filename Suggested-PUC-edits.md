@@ -1,4 +1,4 @@
-Please use this page to record current suggestions for PUC edits, so that all required/recommended changes are kept in one place until they are put into effect. Please include your name next to any comments so that we know whom to contact if there are additional questions. This page will constantly be evolving - as these changes are implemented into Factotum, they will be deleted.
+Please use this page to record current suggestions for PUC edits, so that all required/recommended changes are kept in one place until they are put into effect. Please include your name next to any comments so that we know whom to contact if there are additional questions. This page will constantly be evolving - Kristin or Kathie will periodically review the suggestions and as these changes are implemented into Factotum, they will be deleted.
 
 **Suggestions for new PUCs**  
 _Can list a specific suggestion for a new PUC, or an explanation of what types of products currently don't have a PUC and need one._
