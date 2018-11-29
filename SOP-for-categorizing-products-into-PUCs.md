@@ -56,5 +56,5 @@ The child attribute can be used to tag any product which is specifically being m
 
 Please note that 'baby/infant' products are a separate retail segment, and thus have a small subset of their own PUCs. (e.g. Personal care/child specific/baby wash, baby shampoo, baby lotion)
 
-Everything marketed to under 18, including teens, gets a child flag.  Baby products are a whole retail segment (e.g. they get their own section in stores) so they get their own PUCs.
+Note that certain PUCs will have 'assumed' attributes. An assumed attribute will be an attribute that is _automatically_ applied to any product categorized into a certain PUC. For example, all products placed in the lawn fertilizer PUC will automatically be assigned the attribute 'exterior.' All products in a 'children's toys' PUC will automatically be assigned the attribute 'child.' The user will not need to take any action regarding assumed attributes. A list of assumed attributes applied for certain PUCs can be found on Factotum (coming soon!).
 
