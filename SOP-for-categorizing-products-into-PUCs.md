@@ -26,7 +26,7 @@ _Suggestions for how to search for products when doing bulk assignment of produc
 **Attribute definitions**  
 _Attributes are grouped into types: micro-environment, form, etc. Attributes and definitions are listed here for easy reference, however please reference Factotum for the most up-to-date list._ 
 
-_Form attributes_  
+_Form attributes_ (add definitions)  
 Aerosol  
 Cartridge  
 Foam  
@@ -46,7 +46,7 @@ Trap
 Two-component  
 Wipes  
 
-_Micro-environment attributes_  
+_Micro-environment attributes_ (add definitions)  
 Exterior  
 Interior  
 In-Vehicle  
