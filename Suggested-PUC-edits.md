@@ -6,7 +6,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add baby specific category for baby laundry detergent
 
 **Suggested edits to PUC definitions**
-_List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
+_List suggested edits to PUC definitions, to help clarify PUC definitio  ns (may include expanded definition, or product examples to include in definition)._  
 - Add 'including baby bubble bath' to the definition for bubble bath
 - Indicate where products such as dog nail polish would fit
 - Bar soaps: clarify where bar soaps are categorized when the bar soap is for a specific purpose (e.g. bar soaps for acne, bar soaps for hand washing, bar soaps for body washing vs. general bar soap) (suggestion - if designated for a specific purpose, such as acne bar soap, then bar soap goes under the PUC for that specific purpose)
