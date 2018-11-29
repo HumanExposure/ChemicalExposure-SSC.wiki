@@ -6,7 +6,7 @@ Once a product is categorized into a PUC, each product can be tagged as having s
 
 The latest version of PUCs, PUC definitions, and attributes are always accessible via the 'Download PUCs' button on the 'Get Data' page of Factotum. Each time you download this spreadsheet, the download will reflect the latest version of the PUC information.
 
-**Strategies for bulk assignment of products to PUCs**
+**Strategies for bulk assignment of products to PUCs**  
 _Suggestions for how to search for products when doing bulk assignment of products. Note that when searching for a phrase (>1 word), currently the search results within the bulk assignment of products option will return only products which match the EXACT phrase (e.g. a search on 'spray paint' will return different products than a search on 'paint spray')_  
 1. Search for keywords related to a PUC. Keywords can be words in the PUC itself, or words used in the PUC definition.  
 2. Search on a brand name or manufacturer.  
@@ -26,32 +26,32 @@ _Suggestions for how to search for products when doing bulk assignment of produc
 **Attribute definitions**  
 _Attributes are grouped into types: micro-environment, form, etc. Attributes and definitions are listed here for easy reference, however please reference Factotum for the most up-to-date list._ 
 
-_Form attributes_
-Aerosol
-Cartridge
-Foam
-Foam spray
-Gas
-Gel
-Hose spray
-Hot melt
-Impregnated sheets
-Liquid
-Paste
-Pods
-Powder
-Pump spray
-Solid
-Trap
-Two-component
-Wipes
+_Form attributes_  
+Aerosol  
+Cartridge  
+Foam  
+Foam spray  
+Gas  
+Gel  
+Hose spray  
+Hot melt  
+Impregnated sheets  
+Liquid  
+Paste  
+Pods  
+Powder  
+Pump spray  
+Solid  
+Trap  
+Two-component  
+Wipes  
 
-_Micro-environment attributes_
-Exterior
-Interior
-In-Vehicle
+_Micro-environment attributes_  
+Exterior  
+Interior  
+In-Vehicle  
 
-_Child attribute_
+_Child attribute_  
 The child attribute can be used to tag any product which is specifically being marketed to individuals <18 years of age (e.g. deodorants and fragrances marketed to teens, toothpaste, make-up or nail polish marketed to children, etc). These products would be assigned to their standard PUC, but the product would be tagged with the 'child' attribute.
 
 Please note that 'baby/infant' products are a separate retail segment, and thus have a small subset of their own PUCs. (e.g. Personal care/child specific/baby wash, baby shampoo, baby lotion)
