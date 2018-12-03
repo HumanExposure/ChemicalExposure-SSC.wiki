@@ -17,3 +17,4 @@ _List suggested edits to PUC definitions, to help clarify PUC definitions (may i
 - Add de-wormer in pet care- pesticides definition
 - Add eye brow liner to eye liner puc or create it's own
 - Add lip primer puc, or add it's use in already in use puc definition 
+- Clarify where pepper spray would fall in a puc
