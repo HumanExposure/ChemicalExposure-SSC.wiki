@@ -4,6 +4,8 @@ Please use this page to record current suggestions for PUC edits, so that all re
 _Can list a specific suggestion for a new PUC, or an explanation of what types of products currently don't have a PUC and need one._
 - Add pet care categories specifically for dogs
 - Add baby specific category for baby laundry detergent
+- Add basic aid/otc to PUC (pharmaceutical)
+- Add child's nail polish to child personal care puc
 
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
@@ -13,6 +15,5 @@ _List suggested edits to PUC definitions, to help clarify PUC definitions (may i
 - Indicate where products such as dog nail polish would fit
 - Bar soaps: clarify where bar soaps are categorized when the bar soap is for a specific purpose (e.g. bar soaps for acne, bar soaps for hand washing, bar soaps for body washing vs. general bar soap) (suggestion - if designated for a specific purpose, such as acne bar soap, then bar soap goes under the PUC for that specific purpose)
 - Add de-wormer in pet care- pesticides definition
-- Add basic aid/otc to PUC (pharmaceutical)
 - Add eye brow liner to eye liner puc or create it's own
 - Add lip primer puc, or add it's use in already in use puc definition 
