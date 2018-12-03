@@ -14,6 +14,5 @@ _List suggested edits to PUC definitions, to help clarify PUC definitions (may i
 - Bar soaps: clarify where bar soaps are categorized when the bar soap is for a specific purpose (e.g. bar soaps for acne, bar soaps for hand washing, bar soaps for body washing vs. general bar soap) (suggestion - if designated for a specific purpose, such as acne bar soap, then bar soap goes under the PUC for that specific purpose)
 - Add de-wormer in pet care- pesticides definition
 - Add basic aid/otc to PUC (pharmaceutical)
-- Add dog to pet care/ dog care puc
 - Add eye brow liner to eye liner puc or create it's own
 - Add lip primer puc, or add it's use in already in use puc definition 
