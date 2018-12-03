@@ -6,6 +6,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add baby specific category for baby laundry detergent
 - Add basic aid/otc to PUC (pharmaceutical)
 - Add child's nail polish to child personal care puc
+- Add child's lip gloss/stick/ect to child personal care puc
 
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
