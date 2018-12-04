@@ -9,6 +9,8 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add child's lip gloss/stick/ect to child personal care puc
 - Add puc for color pencils 
 - Add puc for beard related personal care products (oil, shampoo, ect) 
+- Add puc for leather care products (KKI 12/4)
+
 
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
