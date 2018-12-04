@@ -10,7 +10,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for color pencils 
 - Add puc for beard related personal care products (oil, shampoo, ect) 
 - Add puc for leather care products (ConExpo has) currently crosswalked to surface cleaner (KKI 12/4)
-
+- Add puc for metal surface cleaner products (?) (ConExpo has) currently crosswalked to surface cleaner (KKI 12/4)
 
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
