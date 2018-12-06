@@ -14,6 +14,8 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for skin lightening cream (KKI 12/4)
 - Break out construction adhesives (carpet glue, wall paper adhesive) from multi purpose
 - Add puc for child/baby pesticide  
+
+
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
 - Add 'including baby bubble bath' to the definition for bubble bath
@@ -26,3 +28,4 @@ _List suggested edits to PUC definitions, to help clarify PUC definitions (may i
 - Add lip primer puc, or add it's use in already in use puc definition 
 - Clarify where pepper spray would fall in a puc
 - Show difference between markers versus pens--perhaps either expand the definition or add different puc category
+- carpet cleaner PUC indicates 'carpet cleaning products and machine solutions'; add 'for carpet cleaning' vs. 'upholstery cleaner' PUC indicates 'upholstery fabric cleaners' perhaps make this consistent with the carpet cleaner definition and change to 'upholstery fabric cleaning products and machine solutions for upholstery cleaning'
