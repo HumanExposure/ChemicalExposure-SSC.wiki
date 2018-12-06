@@ -13,7 +13,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for metal surface cleaner products (?) (ConExpo has) currently crosswalked to surface cleaner (KKI 12/4)
 - Add puc for skin lightening cream (KKI 12/4)
 - Break out construction adhesives (carpet glue, wall paper adhesive) from multi purpose
-
+- Add puc for child/baby pesticide  
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
 - Add 'including baby bubble bath' to the definition for bubble bath
