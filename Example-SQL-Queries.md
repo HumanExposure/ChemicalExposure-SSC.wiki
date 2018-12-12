@@ -9,6 +9,6 @@ SELECT dashboard_extractedchemical.id, raw_cas, raw_chem_name
 FROM dashboard_extractedchemical 
 WHERE dashboard_extractedchemical.id NOT IN   
     (SELECT dashboard_dsstoxsubstance.extracted_chemical_id   
-    FROM dashboard_dsstoxsubstance)  
+     FROM dashboard_dsstoxsubstance)  
 LIMIT 100000
 ```
