@@ -14,6 +14,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for skin lightening cream (KKI 12/4)
 - Break out construction adhesives (carpet glue, wall paper adhesive) from multi purpose
 - Add puc for child/baby pesticide  
+- Add puc for child specific toothpaste
 
 
 **Suggested edits to PUC definitions**  
