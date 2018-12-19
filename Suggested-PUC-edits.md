@@ -16,6 +16,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for child/baby pesticide  
 - Add puc for child specific toothpaste
 - Add puc for Essential Oil specific (body, ingestion, air freshener) 
+- Add puc for personal care : Skin Whitener 
 
 **Suggested edits to PUC definitions**  
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
