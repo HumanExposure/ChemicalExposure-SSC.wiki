@@ -12,6 +12,3 @@ WHERE dashboard_extractedchemical.id NOT IN
      FROM dashboard_dsstoxsubstance)  
 LIMIT 10000
 ```
-
-Import the list of curated chemicals from Brian into the `factotum.dashboard_dsstoxsubstance` table.
-* With the Excel file change the 
