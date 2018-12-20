@@ -32,3 +32,4 @@ _List suggested edits to PUC definitions, to help clarify PUC definitions (may i
 - Show difference between markers versus pens--perhaps either expand the definition or add different puc category
 - carpet cleaner PUC indicates 'carpet cleaning products and machine solutions'; add 'for carpet cleaning' vs. 'upholstery cleaner' PUC indicates 'upholstery fabric cleaners' perhaps make this consistent with the carpet cleaner definition and change to 'upholstery fabric cleaning products and machine solutions for upholstery cleaning'
 -If a product says 'soil fertilizer' and fails to mention which type, puc should be made clear for filing 
+- Clarify where chalk would fall in a puc
