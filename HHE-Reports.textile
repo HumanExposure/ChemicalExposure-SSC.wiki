@@ -12,7 +12,7 @@
 <table>
 <tr>
 <th>File Name</th>
-<th>Report Title</tr>
+<th>Report Title</th>
 <th>HHE Report #</th>
 <th>Report Date<th>
 <th>Chemical Name</th>
