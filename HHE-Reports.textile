@@ -7,3 +7,24 @@
 <p>To manually extract information from a HHE report to find and prioritize specific chemicals that have a high exposure rate among humans, animals, and nature. This allows for data curation that can lead to an in depth analysis of specific reports based on the wanted chemical(s) of the researcher. </p>
 
 <p style="background-color:Violet;">Before starting your data extraction:  Check the HHE_tracking spreadsheet to make sure your report is not a duplicate of one that has already been extracted (could be a different file name with identical report title and report No.)</p>
+
+<h2>Spreadsheet Glossary</h2>
+<table>
+<tr>File Name</tr>
+<th>Report Title</tr>
+<th>HHE Report #</tr>
+<th>Report Date<tr>
+<th>Chemical Name</tr>
+<th>CAS #</tr>
+<th>NAICs Code</tr>
+<th>Reported Media</tr>
+<th>Date of Sampling</tr>
+<th>Sample Method</tr>
+<th>Analytical Methods</tr>
+<th>Approximate # of Measurements</tr>
+<th>Approximate # of Non-detects</tr>
+<th>Location</tr>
+<th>Population</tr>
+<th>Occupation</tr>
+<th>Facility</tr>
+<th>Notes</tr>
