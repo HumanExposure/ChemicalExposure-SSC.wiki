@@ -4,6 +4,6 @@
 
 <h2>Our intention</h2>
 
-<p>To manually extract information from a HHE report to find and prioritize specific chemicals that have a high exposure rate among humans, animals, and nature. This allows for data curation that can lead to an in depth analysis of specific reports based on the wanted chemical(s) of the researcher. </p>
+<p>**To manually extract information from a HHE report to find and prioritize specific chemicals that have a high exposure rate among humans, animals, and nature. This allows for data curation that can lead to an in depth analysis of specific reports based on the wanted chemical(s) of the researcher. </p>
 
 <p style="background-color:Violet;">Before starting your data extraction:  Check the HHE_tracking spreadsheet to make sure your report is not a duplicate of one that has already been extracted (could be a different file name with identical report title and report No.)</p>
