@@ -12,19 +12,19 @@
 <table>
 <tr>File Name</tr>
 <th>Report Title</tr>
-<th>HHE Report #</tr>
-<th>Report Date<tr>
-<th>Chemical Name</tr>
-<th>CAS #</tr>
-<th>NAICs Code</tr>
-<th>Reported Media</tr>
-<th>Date of Sampling</tr>
-<th>Sample Method</tr>
-<th>Analytical Methods</tr>
-<th>Approximate # of Measurements</tr>
-<th>Approximate # of Non-detects</tr>
-<th>Location</tr>
-<th>Population</tr>
-<th>Occupation</tr>
-<th>Facility</tr>
-<th>Notes</tr>
+<th>HHE Report #</th>
+<th>Report Date<th>
+<th>Chemical Name</th>
+<th>CAS #</th>
+<th>NAICs Code</th>
+<th>Reported Media</th>
+<th>Date of Sampling</th>
+<th>Sample Method</th>
+<th>Analytical Methods</th>
+<th>Approximate # of Measurements</th>
+<th>Approximate # of Non-detects</th>
+<th>Location</th>
+<th>Population</th>
+<th>Occupation</th>
+<th>Facility</th>
+<th>Notes</th>
