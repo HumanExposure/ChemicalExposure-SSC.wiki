@@ -10,7 +10,8 @@
 
 <h2>Spreadsheet Glossary</h2>
 <table>
-<tr>File Name</tr>
+<tr>
+<th>File Name</th>
 <th>Report Title</tr>
 <th>HHE Report #</th>
 <th>Report Date<th>
@@ -28,3 +29,4 @@
 <th>Occupation</th>
 <th>Facility</th>
 <th>Notes</th>
+</tr>
