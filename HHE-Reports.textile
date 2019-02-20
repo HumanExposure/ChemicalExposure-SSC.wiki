@@ -14,7 +14,7 @@
 <th>File Name</th>
 <th>Report Title</th>
 <th>HHE Report #</th>
-<th>Report Date<th>
+<th>Report Date</th>
 <th>Chemical Name</th>
 <th>CAS #</th>
 <th>NAICs Code</th>
