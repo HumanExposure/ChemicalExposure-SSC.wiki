@@ -2,6 +2,7 @@ Please use this page to record current suggestions for PUC edits, so that all re
 
 **Suggestions for new PUCs**  
 _Can list a specific suggestion for a new PUC, or an explanation of what types of products currently don't have a PUC and need one._
+- Add leather cleaner
 - Add pet care categories specifically for dogs
 - Add baby specific category for baby laundry detergent
 - Add basic aid/otc to PUC (pharmaceutical)
