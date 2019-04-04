@@ -19,6 +19,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for personal care : Skin Whitener 
 
 **Suggested edits to PUC definitions**  
+- Water based paints are also considered latex paints?
 _List suggested edits to PUC definitions, to help clarify PUC definitions (may include expanded definition, or product examples to include in definition)._  
 - Indicate where products such as dog nail polish would fit
 - Bar soaps: clarify where bar soaps are categorized when the bar soap is for a specific purpose (e.g. bar soaps for acne, bar soaps for hand washing, bar soaps for body washing vs. general bar soap) (suggestion - if designated for a specific purpose, such as acne bar soap, then bar soap goes under the PUC for that specific purpose)
