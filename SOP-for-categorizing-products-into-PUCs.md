@@ -28,6 +28,7 @@ _Attributes are grouped into types: micro-environment, form, etc. Attributes and
 
 _Form attributes_   
 * Aerosol - Product is sold in a pressurized container containing one or more propellants. The spray produced may consist of smaller droplets than the sprays created by pump sprayers and may be more inhalable.
+* Candle - Products made from max and melted via combustion (flame)
 * Cartridge - Product is a liquid or powder product enclosed in a cartridge for use in computer printers.
 * Foam - Product is mixed with air or other gas during application or use.
 * Foam spray - Product is formed into a foam during use as a result of its being sprayed.
