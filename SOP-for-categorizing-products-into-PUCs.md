@@ -37,7 +37,7 @@ _Form attributes_
 * Hose spray - Product is a designed to be used in a hose-end sprayer.
 * Hot melt - Product is intended to be used in a device that melts the product as part of the product application process.
 * Impregnated sheets - Product is a fiber sheet impregnated with a solid (e.g., dryer sheets)
-* Liquid - Product is readily poured from a container but may be applied using a brush or other device.
+* Liquid - Product is readily poured from a container but may be applied using a brush or other device (includes sunscreen lotions).
 * Paste - Product is a viscous liquid or semisolid that is too viscous to easily pour from a bottle. The material consists of multiple phases (oil, aqueous, solids) that has been mechanically mixed.
 * Pods - Product consists of an oil, liquid, gel, powder or paste that is contained in a flexible plastic container. The container is designed to dissolve in water and release its contents. May be any shape. 
 * Powder - Product is free-flowing and composed of small grains of solid product.
