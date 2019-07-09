@@ -10,7 +10,8 @@ The latest version of PUCs, PUC definitions, and attributes are always accessibl
 _Suggestions for how to search for products when doing bulk assignment of products. Note that when searching for a phrase (>1 word), currently the search results within the bulk assignment of products option will return only products which match the EXACT phrase (e.g. a search on 'spray paint' will return different products than a search on 'paint spray')_  
 1. Search for keywords related to a PUC. Keywords can be words in the PUC itself, or words used in the PUC definition.  
 2. Search on a brand name or manufacturer.  
-3. Search on identified bigrams related to a PUC. (Bigrams here: L:\Lab\HEM\CPDat\PUCs\cat_strategies)  
+3. Search on identified bigrams related to a PUC. (Bigrams here: L:\Lab\HEM\CPDat\PUCs\cat_strategies)
+4. Browse the Household Products Database website.  By browsing various higher level categories, you can see names of specific products in the HHPD which are assigned to that product category. Looking at example products within a product category may give you ideas of keywords to search for in our database, particularly for 'odd' PUCs or PUCs which you are not as familiar with.
 
 **General rules for product to PUC assignment**
 1. If you do not know what a product is, skip it! Do not assign it to a PUC.
