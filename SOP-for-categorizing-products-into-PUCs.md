@@ -2,7 +2,7 @@
 
 In Factotum, products are able to be categorized into product use categories (PUCs) in multiple ways. An individual product can be categorized from it's product page (factotum.epa.gov/product/####). Or, products can be 'batch assigned' to a PUC (from the nav bar, navigate to Data curation/Bulk Assign Products to PUCs). 
 
-Once a product is categorized into a PUC, each product can be tagged as having specific attributes. For example, Glade Fresh Scent Air Freshener Spray would be in the 'air freshener' PUC, with the specific product being tagged with the attribute 'spray.' Note that attributes are assigned to _products_ not to PUCs, however only certain subsets of attributes are _allowed_ for each PUC. We can always add more allowed attributes for a PUC, or new attributes in general. Please just let us know!
+Once a product is categorized into a PUC, each product can be tagged as having specific attributes. For example, Glade Fresh Scent Air Freshener Spray would be in the 'air freshener' PUC, with the specific product being tagged with the attribute 'spray.' Note that attributes are assigned to _products_ not to PUCs, however only certain subsets of attributes are _allowed_ for each PUC. We can always add more allowed attributes for a PUC, or new attributes in general. Please just let us know! Lastly, a product is allowed to have more than one attribute.
 
 The latest version of PUCs, PUC definitions, and attributes are always accessible via the 'Download PUCs' button on the 'Get Data' page of Factotum. Each time you download this spreadsheet, the download will reflect the latest version of the PUC information. Alternatively, the PUC summary page (which includes definition, allowed attributes, and assumed attributes) can be accessed from the http://factotum.epa.gov/pucs/ page, by selecting the icon to the right in each row.
 
@@ -26,6 +26,8 @@ _Suggestions for how to search for products when doing bulk assignment of produc
 
 **Attributes**  
 _Attributes are grouped into types: micro-environment, form, etc. Complete current set of attributes and definitions can be accessed via the Get Data page in Factotum. Up-to-date attribute definitions can also be viewed by hovering over an attribute within the application._ 
+
+Attributes can be assigned in bulk to products already assigned to a PUC through the Data Curation/Bulk Assign Attributes to Products link in Factotum.
 
 _Form attributes_   
 * Aerosol
