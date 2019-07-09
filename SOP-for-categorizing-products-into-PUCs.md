@@ -4,7 +4,7 @@ In Factotum, products are able to be categorized into product use categories (PU
 
 Once a product is categorized into a PUC, each product can be tagged as having specific attributes. For example, Glade Fresh Scent Air Freshener Spray would be in the 'air freshener' PUC, with the specific product being tagged with the attribute 'spray.' Note that attributes are assigned to _products_ not to PUCs, however only certain subsets of attributes are _allowed_ for each PUC. We can always add more allowed attributes for a PUC, or new attributes in general. Please just let us know!
 
-The latest version of PUCs, PUC definitions, and attributes are always accessible via the 'Download PUCs' button on the 'Get Data' page of Factotum. Each time you download this spreadsheet, the download will reflect the latest version of the PUC information.
+The latest version of PUCs, PUC definitions, and attributes are always accessible via the 'Download PUCs' button on the 'Get Data' page of Factotum. Each time you download this spreadsheet, the download will reflect the latest version of the PUC information. Alternatively, the PUC summary page (which includes definition, allowed attributes, and assumed attributes) can be accessed from the http://factotum.epa.gov/pucs/ page, by selecting the icon to the right in each row.
 
 **Strategies for bulk assignment of products to PUCs**  
 _Suggestions for how to search for products when doing bulk assignment of products. Note that when searching for a phrase (>1 word), currently the search results within the bulk assignment of products option will return only products which match the EXACT phrase (e.g. a search on 'spray paint' will return different products than a search on 'paint spray')_  
@@ -24,18 +24,19 @@ _Suggestions for how to search for products when doing bulk assignment of produc
     - Whitening mouthwash --> 'Personal care/dental care'
 
 
-**Attribute definitions**  
-_Attributes are grouped into types: micro-environment, form, etc. Attributes and definitions are listed here for easy reference, however please reference Factotum for the most up-to-date list._ 
+**Attributes**  
+_Attributes are grouped into types: micro-environment, form, etc. Complete current set of attributes and definitions can be accessed via the Get Data page in Factotum. Up-to-date attribute definitions can also be viewed by hovering over an attribute within the application._ 
 
 _Form attributes_   
-* Aerosol - Product is sold in a pressurized container containing one or more propellants. The spray produced may consist of smaller droplets than the sprays created by pump sprayers and may be more inhalable.
-* Candle - Products made from max and melted via combustion (flame)
+* Aerosol - Product is sold in a pressurized container containing one or more propellants. The spray produced may consist of smaller droplets than the sprays created by pump sprayers and may be more inhalable
+* Candle - Products made from wax and melted via combustion (flame)
 * Cartridge - Product is a liquid or powder product enclosed in a cartridge for use in computer printers.
 * Foam - Product is mixed with air or other gas during application or use.
 * Foam spray - Product is formed into a foam during use as a result of its being sprayed.
 * Gas - Gas products such as fuels for camping equipment.
 * Gel - Product is a viscous liquid that is too thick to easily pour from a bottle. The material consists of a single phase where all components are dissolved in a single solvent.
-* Hose spray - Product is a designed to be used in a hose-end sprayer.
+* Granules
+* Hose spray - Product is designed to be used in a hose-end sprayer.
 * Hot melt - Product is intended to be used in a device that melts the product as part of the product application process.
 * Impregnated sheets - Product is a fiber sheet impregnated with a solid (e.g., dryer sheets)
 * Liquid - Product is readily poured from a container but may be applied using a brush or other device (includes sunscreen lotions).
@@ -47,10 +48,10 @@ _Form attributes_
 * Trap - Product is an adhesive designed for trapping insects or rodents
 * Wipes - Product consists of a textile pad impregnated with an oil, liquid, gel, or paste.
 
-_Micro-environment attributes_ (add definitions)  
-* Exterior - Product is identified by labeling for exterior use (e.g., paints and primers).
-* Interior - Product is identified by labeling for interior use (e.g., paints and primers).
-* In-Vehicle  
+_Micro-environment attributes_ 
+* Exterior
+* Interior
+* In-Vehicle
 
 _Specialty type attributes_
 * Two-component - Product is sold as two components that are mixed prior to use.
