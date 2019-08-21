@@ -10,6 +10,13 @@
 
 If you need to find what a product is, you should find the UPC (GS1) to see what the company is and then find what the item is by using the item number they assigned to it. You may be able to find a UPC by working backwards with a check digit calculator to figure out the missing numbers, especially if you have that company's GS1 number. You can also use one of the link below to check the GS1 number to see who owns it currently.
 
+Other facts: 
+* GTIN is a globally unique 14 digit number for trade items/services. 
+* UPC is referred to as the GTIN. The United States uses GS1 for certified UPC GTIN Numbers. 
+* UPC Codes are called a GS1-12 or UPC-A code in the US. 
+* You are assigned a 9 digit prefix if you have a small amount of products, whereas if you have several products you will have a prefix of 6 numbers.
+* [You can translate your 14 digit GTIN to a GS1-12 using these instructions. ](https://www.gs1us.org/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=563)
+
 [Barcode Lookup Website](https://www.barcodelookup.com/)
 
 [GS1 Website](https://www.gs1us.org/)
