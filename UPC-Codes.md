@@ -34,5 +34,5 @@ Other facts:
 
 [Check Digit Calculator ](https://www.gtin.info/check-digit-calculator/)
 
-[GS1 Company Code Check](http://gepir.gs1.org/index.php/search-by-gtin)
+[GS1 Company Code Check](http://gepir.gs1.org/index.php/search-by-party-name)
 
