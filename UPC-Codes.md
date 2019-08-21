@@ -2,9 +2,9 @@
 
 
 
-* The first 6-9 numbers are the "Company Prefix". They identify the specific company that created the product and is on every one of that company's products. This number is assigned to the company by GS1. 
+* The first 6-9 numbers are the "Company Prefix". They identify the specific company that created the product and is on every one of that company's products. This number is assigned to the company by GS1, which means that this number is unique to that company and that company only. 
 
-* The next set of numbers are the "product number" which identifies what item within the company it is. They are assigned by the company not GS1.
+* The next set of numbers are the "product number" which identifies what item within the company it is. They are assigned by the company not GS1, so it is not standardized outside of that specific company. 
 
 * The 12th digit is called the "check digit". This digit is calculated using a calculation based on the first 11 digits of the UPC code. The point of the check digit is to make sure that the information on the barcode has been entered correctly. 
 
