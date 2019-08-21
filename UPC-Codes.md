@@ -1,0 +1,1 @@
+![Anatomy of a UPC Symbol](https://www.gtin.info/wp-content/uploads/2013/12/diagram-upc-anatomy.gif)
