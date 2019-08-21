@@ -8,7 +8,7 @@
 
 * The 12th digit is called the "check digit". This digit is calculated using a calculation based on the first 11 digits of the UPC code. The point of the check digit is to make sure that the information on the barcode has been entered correctly. 
 
-If you need to find what a product is, you should find the UPC (GS1) to see what the company is and then find what the item is by using the item number they assigned to it. You may be able to find a UPC by working backwards with a check digit calculator. 
+If you need to find what a product is, you should find the UPC (GS1) to see what the company is and then find what the item is by using the item number they assigned to it. You may be able to find a UPC by working backwards with a check digit calculator to figure out the missing numbers, especially if you have that company's GS1 number. 
 
 [Barcode Lookup Website](https://www.barcodelookup.com/)
 
