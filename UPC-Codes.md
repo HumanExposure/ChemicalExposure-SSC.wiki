@@ -13,3 +13,5 @@ If you need to find what a product is, you should find the UPC (GS1) to see what
 [Barcode Lookup Website](https://www.barcodelookup.com/)
 
 [GS1 Website](https://www.gs1us.org/)
+
+[Global Trade Item Number UPC Symbol Website](https://www.gtin.info/upc/)
