@@ -11,4 +11,5 @@
 If you need to find what a product is, you should find the UPC (GS1) to see what the company is and then find what the item is by using the item number they assigned to it. 
 
 [Barcode Lookup Website](https://www.barcodelookup.com/)
+
 [GS1 Website](https://www.gs1us.org/)
