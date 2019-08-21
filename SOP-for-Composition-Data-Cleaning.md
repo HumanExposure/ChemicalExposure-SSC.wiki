@@ -13,4 +13,4 @@ General Notes:
 
 * All extra white space and unnecessary symbols, such as "%", are removed. 
 * All uninterpretable composition data, such as "1<3", are removed. 
-* All non-numerical and non-empty strings are removed.
+* All alphabetic strings are removed.
