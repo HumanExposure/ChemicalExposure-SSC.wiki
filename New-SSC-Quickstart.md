@@ -42,7 +42,7 @@ install the things!
 * these need to be installed via request
 
  **Anaconda IDE** - set up a Python 3.7 environment 
-* you can install yourself - try a different browser if it will not download [link](https://www.anaconda.com/distribution/#download-section)
+* you can install yourself - try a different browser if it will not download: [https://www.anaconda.com/distribution/#download-section](https://www.anaconda.com/distribution/#download-section)
 
 - learn to use conda (in the Anaconda Powershell if you're adventurous)
     * [https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
