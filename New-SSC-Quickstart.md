@@ -53,18 +53,19 @@ conda cheatsheet: https://docs.conda.io/projects/conda/en/latest/_downloads/1f5e
 
 
 ### helpful packages (some are already installed with anaconda)
+included are the commands I used to install.  these may have been updated since then!
 
 data science
-* numpy
-* pandas
+* numpy `conda install -c anaconda numpy`
+* pandas `conda install -c anaconda pandas`
 
 parsing tabular data from pdf
-* tabula
+* tabula-py `conda install -c conda-forge tabula-py`
 
 web scraping
-* beautifulsoup
-* requests
+* beautifulsoup `conda install -c anaconda beautifulsoup4`
+* requests `conda install -c anaconda requests`
 
 machine learning
-* scikit
-* tensorflow
+* scikit `conda install -c anaconda scikit-learn`
+* tensorflow `conda install -c anaconda tensorflow`
