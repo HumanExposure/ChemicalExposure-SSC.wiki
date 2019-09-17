@@ -17,7 +17,7 @@ github tl;dr
 * all extraction and data cleaning scripts will be registered here
 * readme's are important!
 
-**factotum  **(https://github.com/HumanExposure/factotum)
+**factotum**  (https://github.com/HumanExposure/factotum)
 * be in the know about factotum dev
 
 
