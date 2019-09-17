@@ -31,18 +31,18 @@
 <th>Notes</th>
 </tr>
 <tr>
-<td>-The name of the downloaded PDF file in the LAB/HEM/HHE report folder
+<td valign="top">-The name of the downloaded PDF file in the LAB/HEM/HHE report folder
 
 -Should start with “HHE_”</td>
 
-<td>-Title of the report itself
+<td valign="top">-Title of the report itself
 
 -Should be on the title page of the report
 </td>
-<td>-The ID number of the report
+<td valign="top">-The ID number of the report
 
 -Important: there may be reports that have similar names or similar studies done. If the ID number is different, so is the report</td>
-<td>-The date the report was published
+<td valign="top">-The date the report was published
 
 -Usually on the title page
 
@@ -50,7 +50,7 @@
 
 -Should be month/year
 </td>
-<td>-Chemicals tested during the study
+<td valign="top">-Chemicals tested during the study
 
 -Can find the basic summary of chemicals in Highlights or Introduction BUT it is important to scan the entire report (specifically the results and Appendix for lists of the specific chemical tested and found) * Remember: we want to capture all the specific chemicals/metals/VOCs/
 Flame Retardants they include
@@ -60,18 +60,18 @@ Flame Retardants they include
 -Items to include with full detail: specific metals, specific VOCs, Particulate matter (size of PM not required), Endotoxins
 
 -Items to include if also tested along with chemicals BUT you should only include basic information (no sample or analytical methods, etc): fungi, bacteria </td>
-<td>-Chemical Abstracts Service #
+<td valign="top">-Chemical Abstracts Service #
 
 -unique to each chemical
 
 -only include if mentioned in report DO NOT look up/add anything not mentioned in report</td>
-<td>-North American Industry Classification System code
+<td valign="top">-North American Industry Classification System code
 
 -trying Ctrl + F NAICs doesn’t always work, if so, try search full name instead
 
 -if report includes this it will most likely be in “Keywords” which is usually found at the end of the report after references
 </td>
-<td>
+<td valign="top">
 -What the chemical(s) was/were sampled in
 EX: Air, Water, Surface Wipe, Food (eg: coffee bean), Blood
 
@@ -81,7 +81,7 @@ EX: Air, Water, Surface Wipe, Food (eg: coffee bean), Blood
 
 *note-each report may be in a different format, so it is important to scan the document first to see what it’s components are
 </td>
-<td>
+<td valign="top">
 -The date the study/sampling occurred
 
 -Is NOT the report date
@@ -96,7 +96,7 @@ EX: Air, Water, Surface Wipe, Food (eg: coffee bean), Blood
 
 -Note: Pay close attention to reports that sample multiple items on multiple days,(e.g. it might state in the Highlights that they sampled in March 2017 and April 2017 but then in methods or results state that they sampled for 5 specific VOCs in March but then only sample 3 out of those 5 VOCs again in April. That would mean those other 2 VOCs would only have March 2017 in their Date of Sampling column
 </td>
-<td>-include both the instruments used to collect samples AND the sampling method use if different from the analytical method used 
+<td valign="top">-include both the instruments used to collect samples AND the sampling method use if different from the analytical method used 
 
 -also include specific sample type (e.g. area, full-shift personal, task-based personal, instantaneous air sample,bulk sludge sample) 
 
@@ -109,7 +109,7 @@ The following are also applicable to Analytical Method:
 
 -this information is usually found in the Methods section of report
 </td>
-<td>
+<td valign="top">
 -Usually the NIOSH method to measure certain/specific things
 
 -This is not a detailed method of what the researchers did
@@ -120,11 +120,11 @@ The following are also applicable to Analytical Method:
 
 
 </td>
-<td>-Actual # of Samples
+<td valign="top">-Actual # of Samples
 
 -check the methods and results section for information on how many samples were collected and measured then refer to charts/tables if any were mentioned in report
 </td>
-<td>-The number of times a chemical’s sample resulted in a non-detect (meaning the chemical was not detected in that specific sampling test) (i.e. approximate number of non-detects is the number of samples where they do not have a value)
+<td valign="top">-The number of times a chemical’s sample resulted in a non-detect (meaning the chemical was not detected in that specific sampling test) (i.e. approximate number of non-detects is the number of samples where they do not have a value)
 
 -will vary with each chemical and sample method (if chemical was tested in multiple ways)
 
@@ -138,14 +138,14 @@ The following are also applicable to Analytical Method:
 
 -Scan entire report of charts/tables chemicals that were measures multiple ways will be included in multiple charts/tables, add up the total NDs listed in ALL charts that include each chemical 
 </td>
-<td>-The location the evaluation was performed 
+<td valign="top">-The location the evaluation was performed 
 
 -generally a State (e.g. Texas, Minnesota, etc.)  
 
 -can be found in the Title or Highlights section
 
 -the location is almost always stated in “Keywords” which is usually found at the end of the report after references</td>
-<td>-The group of people the study was done on
+<td valign="top">-The group of people the study was done on
 
 -It is ok if the report is lacking specifics
 
@@ -163,7 +163,7 @@ Race: X% white, X% black, X% asian, X% other, X% unknown
 
 Note: Employment would be the length of time they worked at the specific facility
 </td>
-<td>-Describes what the researched population does
+<td valign="top">-Describes what the researched population does
 
 -Usually listed in analytical methods, background and population information
 
@@ -171,7 +171,7 @@ Note: Employment would be the length of time they worked at the specific facilit
 
 -May or may not be a specific job listed
 </td>
-<td>-Where (specially) the study took place
+<td valign="top">-Where (specially) the study took place
 
 -Usually listed in the introduction, summary, and background 
 
@@ -183,7 +183,7 @@ Note: Employment would be the length of time they worked at the specific facilit
 
 -Do not need to include the number of facilities evaluated (sometimes there are more than one)
 </td>
-<td>-If the study does not involve chemicals put that here
+<td valign="top">-If the study does not involve chemicals put that here
 
 -If there is anything interesting to add to the report put that here
 
