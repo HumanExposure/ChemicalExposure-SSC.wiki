@@ -42,11 +42,11 @@ install the things!
 * these need to be installed via request
 
  **Anaconda IDE** - set up a Python 3.7 environment 
-* you can install yourself - try a different browser if it will not download
+* you can install yourself - try a different browser if it will not download [link](https://www.anaconda.com/distribution/#download-section)
 
 - learn to use conda (in the Anaconda Powershell if you're adventurous)
-* [https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
-* conda cheatsheet: https://docs.conda.io/projects/conda/en/latest/_downloads/1f5ecf5a87b1c1a8aaf5a7ab8a7a0ff7/conda-cheatsheet.pdf
+    * [https://conda.io/projects/conda/en/latest/user-guide/getting-started.html](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+    * conda cheatsheet: https://docs.conda.io/projects/conda/en/latest/_downloads/1f5ecf5a87b1c1a8aaf5a7ab8a7a0ff7/conda-cheatsheet.pdf
 
  **HeidiSQL**
 * for you squirrelly people, not everyone will need this:  [https://www.heidisql.com/download.php](https://www.heidisql.com/download.php)
