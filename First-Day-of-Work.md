@@ -31,10 +31,10 @@ Required EPA Training Courses
 
 Review Product Composition Related Papers
 * Review the following papers to become familiar with previous projects and databases (<em>Paper hand-outs available!</emp>)
-* CPDat
-* CPCat
-* CPCPdb
-* Product Use Categories (PUCs)
+  * CPDat (<em>links TBD</em>)
+  * CPCat
+  * CPCPdb
+  * Product Use Categories (PUCs)
 
 Quick Start Guide
 -----------------
