@@ -56,16 +56,17 @@ install the things!
 included are the commands I used to install.  these may have been updated since then!
 
 data science
-* numpy `conda install -c anaconda numpy`
-* pandas `conda install -c anaconda pandas`
+* [numpy](https://anaconda.org/anaconda/numpy) `conda install -c anaconda numpy`
+* [pandas](https://anaconda.org/anaconda/pandas) `conda install -c anaconda pandas`
 
 parsing tabular data from pdf
-* tabula-py `conda install -c conda-forge tabula-py`
+* [tabula-py](https://anaconda.org/conda-forge/tabula-py) `conda install -c conda-forge tabula-py`
 
 web scraping
-* beautifulsoup `conda install -c anaconda beautifulsoup4`
-* requests `conda install -c anaconda requests`
+* [beautifulsoup](https://anaconda.org/anaconda/beautifulsoup4) `conda install -c anaconda beautifulsoup4`
+* [requests](https://anaconda.org/anaconda/requests) `conda install -c anaconda requests`
 
 machine learning
-* scikit `conda install -c anaconda scikit-learn`
-* tensorflow `conda install -c anaconda tensorflow`
+* [scikit](https://anaconda.org/anaconda/scikit-learn) `conda install -c anaconda scikit-learn`
+* [tensorflow](https://anaconda.org/anaconda/tensorflow) `conda install -c anaconda tensorflow`
+  * for base-only tensorflow, see [here](https://anaconda.org/anaconda/tensorflow-base)
