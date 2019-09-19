@@ -2,8 +2,8 @@ Welcome to the Team! The following are the nitty-gritty things you'll want to co
 
 Badge and Parking
 -----------------
-* <a href="https://intranet.epa.gov/rtp/services/facility/transpo/parking/parking.htm">Request a parking pass</a>
-* If you don't have your badge, discuss with Kathie Dionisio about a <a href="https://intranet.epa.gov/rtp/services/facility/idpasspt.htm">temporary badge</a>
+* <a href="https://intranet.epa.gov/rtp/services/facility/transpo/parking/parking.htm" target="_blank">Request a parking pass</a>
+* If you don't have your badge, discuss with Kathie Dionisio about a <a href="https://intranet.epa.gov/rtp/services/facility/idpasspt.htm" target="_blank">temporary badge</a>
   * Ask the badge office for any assistance filling out the form!
 
 Office Phone Set-Up
@@ -16,13 +16,13 @@ Computer Set-Up
 
 Required ISHEM Session 1 Training
 --------------------------------
-* Review the <a href="https://intranet.ord.epa.gov/shem-rtp/training">latest training schedule</a>
+* Review the <a href="https://intranet.ord.epa.gov/shem-rtp/training" target="_blank">latest training schedule</a>
 * Register with Valeria Jarman (ext. 2109)
   *  <em>You only need to complete the first session!<em/>
 
 Required EPA Training Courses
 -----------------------------
-* <a href="https://intranet.epa.gov/oarm/fedtalent/elearning.html">eLearning<a/>
+* <a href="https://intranet.epa.gov/oarm/fedtalent/elearning.html" target="_blank">eLearning<a/>
 * Log into "FedTalent"
 * Complete the following mandatory trainings:
   * Information Security and Privacy Awareness Training
@@ -38,4 +38,4 @@ Review Product Composition Related Papers
 
 Quick Start Guide
 -----------------
-* Review the <a href="https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/New-SSC-Quickstart">New SCC Quick Start Guide<a/> for more set-up help!
+* Review the <a href="https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/New-SSC-Quickstart" target="_blank">New SCC Quick Start Guide<a/> for more set-up help!
