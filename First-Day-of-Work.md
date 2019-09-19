@@ -5,3 +5,37 @@ Badge and Parking
 * <a href="https://intranet.epa.gov/rtp/services/facility/transpo/parking/parking.htm">Request a parking pass</a>
 * If you don't have your badge, discuss with Kathie Dionisio about a <a href="https://intranet.epa.gov/rtp/services/facility/idpasspt.htm">temporary badge</a>
 **Ask the badge office for any assistance filling out the form!
+
+Office Phone Set-Up
+-------------------
+* Follow instructions on your desk to set up your office phone's voicemail box
+
+Computer Set-Up
+---------------
+* Get your computer set up with IT assistance ASAP! They should have left a ticket on your desk with information to call. They come in person and set you up in ~15 minutes with your login and other access.
+
+Required ISHEM Session 1 Training
+--------------------------------
+* Review the <a href="https://intranet.ord.epa.gov/shem-rtp/training">latest training schedule</a>
+* Register with Valeria Jarman (ext. 2109)
+** <em>You only need to complete the first session!<em/>
+
+Required EPA Training Courses
+-----------------------------
+* <a href="https://intranet.epa.gov/oarm/fedtalent/elearning.html">eLearning<a/>
+* Log into "FedTalent"
+* Complete the following mandatory trainings:
+** Information Security and Privacy Awareness Training
+** FOIA Awareness Training
+** Records Management
+
+Review Product Composition Related Papers
+* Review the following papers to become familiar with previous projects and databases (<em>Paper hand-outs available!</emp>)
+*CPDat
+*CPCat
+*CPCPdb
+* Product Use Categories (PUCs)
+
+Quick Start Guide
+-----------------
+* Review the <a href="">Quick Start Guide<a/> for more set-up help!
