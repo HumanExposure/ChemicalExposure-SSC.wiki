@@ -35,7 +35,7 @@ Review Product Composition Related Papers
   * [CPDat Article](https://www.nature.com/articles/sdata2018125)
   * [CPCat](https://www.sciencedirect.com/science/article/pii/S2214750014001632)
   * CPCPdb
-  * Product Use Categories (PUCs)
+  * Product Use Categories (PUCs) [Wiki Page!](https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/SOP-for-categorizing-products-into-PUCs)
 `[ALL Publications :) ](https://cfpub.epa.gov/si/si_lab_search_results.cfm?SIType=PR&TIMSType=Journal&showCriteria=0&view=citation&sortBy=pubDateYear&keyword=ExpoCast)`
 Quick Start Guide
 -----------------
