@@ -31,11 +31,11 @@ Required EPA Training Courses
 
 Review Product Composition Related Papers
 * Review the following papers to become familiar with previous projects and databases (<em>Paper hand-outs available!</emp>)
-*CPDat
-*CPCat
-*CPCPdb
+* CPDat
+* CPCat
+* CPCPdb
 * Product Use Categories (PUCs)
 
 Quick Start Guide
 -----------------
-* Review the <a href="">Quick Start Guide<a/> for more set-up help!
+* Review the <a href="https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/New-SSC-Quickstart">New SCC Quick Start Guide<a/> for more set-up help!
