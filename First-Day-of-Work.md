@@ -18,16 +18,16 @@ Required ISHEM Session 1 Training
 --------------------------------
 * Review the <a href="https://intranet.ord.epa.gov/shem-rtp/training">latest training schedule</a>
 * Register with Valeria Jarman (ext. 2109)
-** <em>You only need to complete the first session!<em/>
+* *  <em>You only need to complete the first session!<em/>
 
 Required EPA Training Courses
 -----------------------------
 * <a href="https://intranet.epa.gov/oarm/fedtalent/elearning.html">eLearning<a/>
 * Log into "FedTalent"
 * Complete the following mandatory trainings:
-** Information Security and Privacy Awareness Training
-** FOIA Awareness Training
-** Records Management
+* * Information Security and Privacy Awareness Training
+* * FOIA Awareness Training
+* * Records Management
 
 Review Product Composition Related Papers
 * Review the following papers to become familiar with previous projects and databases (<em>Paper hand-outs available!</emp>)
