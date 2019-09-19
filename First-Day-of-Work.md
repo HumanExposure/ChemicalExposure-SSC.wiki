@@ -30,6 +30,7 @@ Required EPA Training Courses
   * Records Management
 
 Review Product Composition Related Papers
+-----------------------------------------
 * Review the following papers to become familiar with previous projects and databases (<em>Paper hand-outs available!</emp>)
   * CPDat (<em>links TBD</em>)
   * CPCat
