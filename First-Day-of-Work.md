@@ -36,7 +36,9 @@ Review Product Composition Related Papers
   * [CPCat](https://www.sciencedirect.com/science/article/pii/S2214750014001632)
   * CPCPdb
   * Product Use Categories (PUCs) [Wiki Page!](https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/SOP-for-categorizing-products-into-PUCs)
-[ALL Publications :) ](https://cfpub.epa.gov/si/si_lab_search_results.cfm?SIType=PR&TIMSType=Journal&showCriteria=0&view=citation&sortBy=pubDateYear&keyword=ExpoCast)`
+  * [ALL Publications :) ](https://cfpub.epa.gov/si/si_lab_search_results.cfm?SIType=PR&TIMSType=Journal&showCriteria=0&view=citation&sortBy=pubDateYear&keyword=ExpoCast)`
+  * Presentation on ChemExpoDB/Factotum Suite: L:\Lab\HEM\Presentations (<em>once you have access!</em>)
+
 Quick Start Guide
 -----------------
 * Review the <a target="_blank" rel="noopener noreferrer" href="https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/New-SSC-Quickstart">New SCC Quick Start Guide<a/> for more set-up help!
