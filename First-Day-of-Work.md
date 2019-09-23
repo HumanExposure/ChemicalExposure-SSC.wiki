@@ -14,6 +14,13 @@ Computer Set-Up
 ---------------
 * Get your computer set up with IT assistance ASAP! They should have left a ticket on your desk with information to call. They come in person and set you up in ~15 minutes with your login and other access.
 
+Software Requests
+-----------------
+* <a href="https://usepa.sharepoint.com/sites/EZForms/SitePages/Home.aspx"> EForms Request </a>
+* Complete the "Freeware/Shareware" form with a list of any software you need (e.g. R, MySQL, script editor)
+* Complete the "Program Office Share Folder" to receive access to the shared HEM folder on the L drive
+  * In the Resource section, indicate ‘read and write access to L:\Lab\HEM’
+
 Required ISHEM Session 1 Training
 --------------------------------
 * Review the <a target="_blank" rel="noopener noreferrer" href="https://intranet.ord.epa.gov/shem-rtp/training">latest training schedule</a>
