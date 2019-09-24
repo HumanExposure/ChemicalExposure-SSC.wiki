@@ -3,6 +3,12 @@ Extract data from NIOSH Health Hazard Evaluations.
 
 For instructions on how to do this, see the [SOP for Extracting HHE Reports](https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/HHE-Reports)
 
+Deadlines for HHE reports:
+* 600 done by October 1, 2019
+* 800 done by January 1, 2020
+* 1000 done by April 1, 2020
+* All 1312 done by July 1, 2020
+
 # PUC Assignment
 Categorize Factotum products into Product Use Categories. 
 
