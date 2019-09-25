@@ -23,7 +23,7 @@ github tl;dr
 
 get access to the L drive
 -------------------------
-1. Navigate to https://usepa.sharepoint.com/sites/EZForms/SitePages/Home.aspx
+1. Navigate to https://usepa.sharepoint.com/sites/EZForms/SitePages/Home.aspx and select "Program Office Share Folder"
 2. In the Resource section, indicate ‘read and write access to L:\Lab\HEM’
 
 
