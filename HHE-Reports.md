@@ -96,7 +96,6 @@ To manually extract information from a HHE report to find and prioritize specifi
 **Raw chemical name**	
 - Chemicals tested during the study
 - Can find the basic summary of chemicals in Highlights or Introduction BUT it is important to scan the entire report (specifically the results and Appendix for lists of the specific chemical tested and found) * Remember: we want to capture all the specific chemicals/metals/VOCs/Flame Retardants they include
-- Each chemical should have it’s own individual line on the extraction excel sheet
 - Items to include with full detail: specific metals, specific VOCs, Particulate matter (size of PM not required), Endotoxins
 - Items to include if also tested along with chemicals BUT you should only include basic information (no sample or analytical methods, etc): fungi, bacteria
 
