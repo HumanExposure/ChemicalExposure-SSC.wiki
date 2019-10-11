@@ -8,4 +8,4 @@ lkoval 10/11/2019
     * **When in doubt, ask Kathie.**
 
 2. Navigate to the appropriate data source. If an appropriate data source does not exists, create one.
-3. Within the data source, create a data group for each unique report from which you are extracting data. This should be the title of the report or a concise descriptor if the title is long. 
+3. Within the data source, create a data group for each unique report from which you are extracting data. The title of the data group should be the title of the report or a concise descriptor if the title is long. 
