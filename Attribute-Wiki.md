@@ -3,7 +3,7 @@
 **Note** When assigning attributes, look to the title of the product. If it says FOAMING it should be assigned the foam attribute. It's how humans are exposed to it, not how it comes packaged. 
 __________________________________________________________________________________________________________________________
 **Aerosol**
-![](https://www.lexico.com/en/definition/aerosol)
+_Definition_ A substance enclosed under pressure and released as a fine spray by means of a propellant gas.
 __________________________________________________________________________________________________________________________
 **Candle**
 
@@ -58,3 +58,6 @@ ________________________________________________________________________________
 __________________________________________________________________________________________________________________________
 **Wipes**
 
+__________________________________________________________________________________________________________________________
+
+All definitions were procured by Lexico.com. It is related to Oxford, which publishes the Oxford English Dictionary, which has been curating and documenting the English language since the 1880s. 
