@@ -3,7 +3,7 @@
 **Note** When assigning attributes, look to the title of the product. If it says FOAMING it should be assigned the foam attribute. It's how humans are exposed to it, not how it comes packaged. 
 __________________________________________________________________________________________________________________________
 **Aerosol**
-
+![](https://www.lexico.com/en/definition/aerosol)
 __________________________________________________________________________________________________________________________
 **Candle**
 
