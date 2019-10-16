@@ -52,19 +52,28 @@ ________________________________________________________________________________
 _Definition_ An elongated seed vessel of a leguminous plant such as the pea, splitting open on both sides when ripe. In the case of PUCs, any self contained 'pod' that has the chemicals on the inside that come out when ruptured. 
 __________________________________________________________________________________________________________________________
 **Powder**
-_Definition_
+_Definition_ Fine, dry particles produced by the grinding, crushing, or disintegration of a solid substance.
+1.1 A cosmetic in the form of powder, applied to a person's face with a brush or soft pad.
 __________________________________________________________________________________________________________________________
 **Pump spray**
-_Definition_
+_Definition_ A combonation of the definition for spray as seen above and the below definition of the word **pump**:
+A mechanical device using suction or pressure to raise or move liquids, compress gases, or force air into inflatable objects such as tyres.
 __________________________________________________________________________________________________________________________
 **Solid**
-_Definition_
+_Definition_  1 Firm and stable in shape; not liquid or fluid.
+1.1 Strongly built or made of strong materials; not flimsy or slender.
+1.2 Consisting of the same substance throughout.
 __________________________________________________________________________________________________________________________
 **Trap**
-_Definition_
+_Definition_ A device or enclosure designed to catch and retain animals, typically by allowing entry but not exit or by catching hold of a part of the body.
+
+_**OR**_
+
+A container or device used to collect something, or a place where something collects.
+1.1 A curve in the waste pipe from a bath, basin, or toilet that is always full of liquid and prevents gases from coming up the pipe into the building.
 __________________________________________________________________________________________________________________________
 **Wipes**
-_Definition_
+_Definition_ A disposable cloth treated with a cleansing agent, for wiping things clean.
 __________________________________________________________________________________________________________________________
 
 All definitions were procured by Lexico.com. It is "powered" by Oxford, which publishes the Oxford English Dictionary, which has been curating and documenting the English language since the 1880s. 
