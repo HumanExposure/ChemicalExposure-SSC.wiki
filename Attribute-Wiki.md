@@ -60,4 +60,4 @@ ________________________________________________________________________________
 _Definition_
 __________________________________________________________________________________________________________________________
 
-All definitions were procured by Lexico.com. It is related to Oxford, which publishes the Oxford English Dictionary, which has been curating and documenting the English language since the 1880s. 
+All definitions were procured by Lexico.com. It is "powered" by Oxford, which publishes the Oxford English Dictionary, which has been curating and documenting the English language since the 1880s. 
