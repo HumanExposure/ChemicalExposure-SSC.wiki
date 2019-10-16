@@ -4,6 +4,7 @@
 __________________________________________________________________________________________________________________________
 **Aerosol**
 _Definition_ A substance enclosed under pressure and released as a fine spray by means of a propellant gas.
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi-h_eohaHlAhXsmeAKHXqzDjkQjRx6BAgBEAQ&url=https%3A%2F%2Fwastenottoronto.fandom.com%2Fwiki%2FAerosol_Cans_(Full_or_Partially_Full)&psig=AOvVaw2jV-niX7zVRcs4x8uLuYZV&ust=1571324294722018)
 __________________________________________________________________________________________________________________________
 **Candle**
 _Definition_ A cylinder or block of wax or tallow with a central wick which is lit to produce light as it burns.
