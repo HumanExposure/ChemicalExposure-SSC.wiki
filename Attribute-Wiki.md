@@ -8,6 +8,7 @@ _Definition_ A substance enclosed under pressure and released as a fine spray by
 __________________________________________________________________________________________________________________________
 **Candle**
 _Definition_ A cylinder or block of wax or tallow with a central wick which is lit to produce light as it burns.
+![Example](https://www.fix.com/assets/content/15528/types-of-candles.png)
 __________________________________________________________________________________________________________________________
 **Cartridge**
 _Definition_ A container holding a spool of photographic film, a quantity of ink, etc., designed for insertion into a mechanism.
