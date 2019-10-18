@@ -19,7 +19,7 @@ lkoval 10/18/2019
         * document_type should be a two letter code for what type of document it is. The options are **AC** (academic), **FG** (federal government US), **FO** (foreign government), **JA** (journal article), **SG** (state government), and **UN** (unknown). These options can also be found under *code menu* -> *chemical presence list* on the menu bar on the page for creating a new data group. 
         * url, if applicable/known, contains a link to where the report was found
         * organization is the organization (or journal name) associated with, issuing, or publishing a data document.
-    *See the file *example_registered_records_file_to_upload* in the folder listed at the bottom of the page for an example of what a registered records file to upload should look like.
+    * See the file *example_registered_records_file_to_upload* in the folder listed at the bottom of the page for an example of what a registered records file to upload should look like.
 4. After creating a new data group, in the *upload* section of the table at the top, click the *documents* tab and select the folder where all copies of the document you are uploading are located. Click submit, and all the documents should show as matched.
 5. Extract the tables
     * On the data document page for each table, put the table caption as the subtitle and make any relevant notes in the notes section.
@@ -41,9 +41,10 @@ lkoval 10/18/2019
             * cpcat_sourcetype- fill in with empty string
         * extracted text should be written to a csv file. You can write a single csv per table or have multiple tables in the same csv since individual chemicals are tied to the data_document_id and filename. See the file *example_extracted_text_to_upload.csv* in the folder listed at the bottom of the page for an example of what the csv might look like. Note that in the example cpcat_sourcetype is included, but this can be disregarded.
         * An example of a script can be found here: <https://github.com/HumanExposure/data_mgmt_scripts/blob/master/Danish%20CPS/dcps_86.py> and more examples can be found here: <https://github.com/HumanExposure/data_mgmt_scripts>
-6. Upload the script to the GitHub repository located here: <https://github.com/HumanExposure/data_mgmt_scripts>. You can add the script to an existing folder if it is relevant, or create a new folder. When creating a new folder be sure to include a ReadMe. Send Kathie a link directly to the script and have her register it. You won't be able to proceed until the script has been registered.
+6. Upload the script to the GitHub repository located here: <https://github.com/HumanExposure/data_mgmt_scripts>. You can add the script to an existing folder if it is relevant, or create a new folder. When creating a new folder be sure to include a ReadMe. Send Kathie a link directly to the script and have her register it. You won't be able to proceed until this step has been completed.
 7. Once the script has been registered, click on the *extracted text* tab in the table on the data group page. Select your script. Next select the extracted text csv you generated and click submit. The documents associated with the csv should show as extracted. Repeat as many times as needed.
 
 
 
-* examples files can be found on the L drive : L:\Lab\HEM\Example CP files
+* examples files can be found on the L drive
+    * L:\Lab\HEM\Example CP files
