@@ -19,17 +19,19 @@ lkoval 10/18/2019
         * document_type should be a two letter code for what type of document it is. The options are **AC** (academic), **FG** (federal government US), **FO** (foreign government), **JA** (journal article), **SG** (state government), and **UN** (unknown). These options can also be found under *code menu* -> *chemical presence list* on the menu bar on the page for creating a new data group. 
         * url, if applicable/known, contains a link to where the report was found
         * organization is the organization (or journal name) associated with, issuing, or publishing a data document.
-4. After creating a new data group, in the *upload* section of the table at the top, click the *documents* tab and select the folder where all copies of the document you are uploading are located. Click submit, and all the documents should show as *matched*.
+    *See the file *example_registered_records_file_to_upload* in the folder listed at the bottom of the page for an example of what a registered records file to upload should look like.
+4. After creating a new data group, in the *upload* section of the table at the top, click the *documents* tab and select the folder where all copies of the document you are uploading are located. Click submit, and all the documents should show as matched.
 5. Extract the tables
-    * Determine if a script should be written or if it should be done by hand. Manual extraction is usually a better choice for short tables or tables that have a non-standard format.
-    * For a manual extraction you will first need to enter the associated fields for the extracted text on the left before you have the option to enter chemicals. Fill out fields for which you have available information. It is okay to leave fields blank if that information is not present. A general guide to the different fields is listed below for information on extraction via script.
-    * Script- all of the fields listed below **must** be a column header in the extracted text file that is uploaded.
+    * On the data document page for each table, put the table caption as the subtitle and make any relevant notes in the notes section.
+    * Determine if a script should be written or if it should be extracted by hand. Manual extraction is usually a better choice for short tables or tables that have a non-standard format.
+    * For a **manual extraction** you will first need to enter the associated fields for the extracted text on the left before you have the option to enter chemicals. Fill out fields for which you have available information. It is okay to leave fields blank if that information is not present. A general guide to the different fields is listed below for information on extraction via script.
+    * **Script**- all of the fields listed below *must* be a column header in the extracted text file that is uploaded, even if all values are an empty string.
         * chemical specific information. If one or more of the fields is not present, fill in with an empty string:
             * raw_cas- cas number
             * raw_chem_name- reported chemical name
             * report_funcuse- functional use
         * document/table specific information- these fields should be populated for every single extracted chemical though it will likely be the same information
-            * data_document_id- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title. 
+            * data_document_id- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title. See the file *example_downloaded_register_records.csv* in the folder listed at the bottom of the page to see an example of the registered records file that you can download from Factotum.
             * data_document_filename- this is the same filename that was on the uploaded registered records file. It can also be found on the downloaded registered records file along with the data_document_id.
             * doc_date- date on the document
             * raw_category- if document provides some type of classification. This is usually filled in with an empty string
@@ -37,3 +39,11 @@ lkoval 10/18/2019
             * description_cpcat- fill in with empty string
             * cpcat_code- fill in with empty string
             * cpcat_sourcetype- fill in with empty string
+        * extracted text should be written to a csv file. You can write a single csv per table or have multiple tables in the same csv since individual chemicals are tied to the data_document_id and filename. See the file *example_extracted_text_to_upload.csv* in the folder listed at the bottom of the page for an example of what the csv might look like. Note that in the example cpcat_sourcetype is included, but this can be disregarded.
+        * An example of a script can be found here: <https://github.com/HumanExposure/data_mgmt_scripts/blob/master/Danish%20CPS/dcps_86.py> and more examples can be found here: <https://github.com/HumanExposure/data_mgmt_scripts>
+6. Upload the script to the GitHub repository located here: <https://github.com/HumanExposure/data_mgmt_scripts>. You can add the script to an existing folder if it is relevant, or create a new folder. When creating a new folder be sure to include a ReadMe. Send Kathie a link directly to the script and have her register it. You won't be able to proceed until the script has been registered.
+7. Once the script has been registered, click on the *extracted text* tab in the table on the data group page. Select your script. Next select the extracted text csv you generated and click submit. The documents associated with the csv should show as extracted. Repeat as many times as needed.
+
+
+
+* examples files can be found on the L drive : L:\Lab\HEM\Example CP files
