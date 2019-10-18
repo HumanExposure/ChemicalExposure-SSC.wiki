@@ -24,7 +24,7 @@ lkoval 10/18/2019
 5. Extract the tables
     * On the data document page for each table, put the table caption as the subtitle and make any relevant notes in the notes section.
     * Determine if a script should be written or if it should be extracted by hand. Manual extraction is usually a better choice for short tables or tables that have a non-standard format.
-    * For a **manual extraction** you will first need to enter the associated fields for the extracted text on the left before you have the option to enter chemicals. Fill out fields for which you have available information. It is okay to leave fields blank if that information is not present. A general guide to the different fields is listed below for information on extraction via script.
+    * For a **manual extraction** you will first need to enter the associated fields for the extracted text on the left before you have the option to enter chemicals. Fill out fields for which you have available information. It is okay to leave fields blank if that information is not present. A general guide to the different fields can be found below.
     * **Script**- all of the fields listed below *must* be a column header in the extracted text file that is uploaded, even if all values are an empty string.
         * chemical specific information. If one or more of the fields is not present, fill in with an empty string:
             * raw_cas- cas number
