@@ -1,21 +1,39 @@
-lkoval 10/11/2019
+lkoval 10/18/2019
 
 1. Identify appropriate tables for extraction.  
     * Tables of chemicals that have been detected during sampling or testing.
     * Tables of chemicals that have been explicitly not detected during sampling or testing. An accompanying note should be added stating the table was for non-detects.
     * For tables that are a mix of detects and non-detects, only extract the detects, and make a note that chemicals that were not detected were omitted from extraction.
-    * Some tables do not indicate chemical presence, but contain other information that we could potentially find useful such as functional use. These tables are a judgement call and can be valuable, but more often than not, are *not* extracted. Often it is helpful to get a second opinion for these cases. 
+    * Some tables do not indicate chemical presence, but contain other information that we could potentially find useful such as functional use. These tables are a judgement call and can be valuable, but get a second opinion. Probably more often then not, we don't end up extracting these.  
     * **When in doubt, ask Kathie.**
 
 2. Navigate to the appropriate data source. If an appropriate data source does not exists, create one.
 3. Within the data source, create a data group for each unique report from which you are extracting data. 
     * The title of the data group should be the title of the report or a concise descriptor if the title is long. 
-    * Group type should be "chemical presence list"
-    * Fill out the rest of the fields with appropriate information
-    * Fill out and upload the registered records file (template can be downloaded if needed). This should include a copy of the document for each table in the document you want to extract. For example, if a report has 5 tables for extraction, the document should be listed in the registered records file 5 times and 5 copies of the document will need to exist wherever everything is being uploaded from. 
-        * A filename can't be repeated for uploading so each instance of a repeated document will need to be versioned in both the filename field in the registered records file, as well as on all of the copies of the actual document for uploading. These should be an identical match. 
-        * The title field should be "report title" or "report title- table x" if there are multiple tables being extracted from a single report or if there is an ambiguity as to what is being extracted.
-        * document_type should have a two letter code for what type of document it is. The options are **AC** (academic), **FG** (federal government US), **FO** (foreign government), **JA** (journal article), **SG** (state government), and **UN** (unknown). These options can be found under *code menu* -> *chemical presence list* found on the menu bar on the page for creating a new data group. 
-        * url, if applicable, contains a link to the url where the report was found
-        * organization is the group who was responsible for publishing the report.
-5. Once all the registered records are uploaded and documents are matched
+    * Description and url are optional, but if you have pertinent information on the document, it is helpful to add it.
+    * Group type should be "chemical presence list".
+    * Fill out the rest of the fields with appropriate information.
+    * Fill out and upload the registered records file (template can be downloaded if needed). This should include a copy of the document for each table in the document you want to extract. For example, if a report has 5 tables that need to be extracted, the document should be listed in the registered records file 5 times and 5 copies of the document will need to exist wherever everything is being uploaded from.
+        * A filename can't be repeated while uploading a single registered records file, so each instance of a repeated document will need to be differentiated somehow, usually by adding an additional number or letter to the end of the filename. This not only needs to be reflected in the filename field in the registered records file, but the actual copies of the documents should be renamed as well. In other words, there should be an identical one-to-one match between the filenames listed in the registered records file and the copies of the documents for uploading. 
+        * The title field should be "report title" or "report title- table x" if there are multiple tables being extracted from a single report, or if there is an ambiguity as to what is being extracted.
+        * document_type should be a two letter code for what type of document it is. The options are **AC** (academic), **FG** (federal government US), **FO** (foreign government), **JA** (journal article), **SG** (state government), and **UN** (unknown). These options can also be found under *code menu* -> *chemical presence list* on the menu bar on the page for creating a new data group. 
+        * url, if applicable/known, contains a link to where the report was found
+        * organization is the organization (or journal name) associated with, issuing, or publishing a data document.
+4. After creating a new data group, in the *upload* section of the table at the top, click the *documents* tab and select the folder where all copies of the document you are uploading are located. Click submit, and all the documents should show as *matched*.
+5. Extract the tables
+    * Determine if a script should be written or if it should be done by hand. Manual extraction is usually a better choice for short tables or tables that have a non-standard format.
+    * For a manual extraction you will first need to enter the associated fields for the extracted text on the left before you have the option to enter chemicals. Fill out fields for which you have available information. It is okay to leave fields blank if that information is not present. A general guide to the different fields is listed below for information on extraction via script.
+    * Script- all of the fields listed below **must** be a column header in the extracted text file that is uploaded.
+        * chemical specific information. If one or more of the fields is not present, fill in with an empty string:
+            * raw_cas- cas number
+            * raw_chem_name- reported chemical name
+            * report_funcuse- functional use
+        * document/table specific information- these fields should be populated for every single extracted chemical though it will likely be the same information
+            * data_document_id- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title. 
+            * data_document_filename- this is the same filename that was on the uploaded registered records file. It can also be found on the downloaded registered records file along with the data_document_id.
+            * doc_date- date on the document
+            * raw_category- if document provides some type of classification. This is usually filled in with an empty string
+            * cat_code- fill in with empty string
+            * description_cpcat- fill in with empty string
+            * cpcat_code- fill in with empty string
+            * cpcat_sourcetype- fill in with empty string
