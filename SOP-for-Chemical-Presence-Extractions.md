@@ -27,18 +27,18 @@ lkoval 10/18/2019
     * For a **manual extraction** you will first need to enter the associated fields for the extracted text on the left before you have the option to enter chemicals. Fill out fields for which you have available information. It is okay to leave fields blank if that information is not present. A general guide to the different fields can be found below.
     * **Script**- all of the fields listed below *must* be a column header in the extracted text file that is uploaded, even if all values are an empty string.
         * chemical specific information. If one or more of the fields is not present, fill in with an empty string. Remove any extraneous symbols:
-            * raw_cas- cas number
-            * raw_chem_name- reported chemical name
-            * report_funcuse- functional use
+            * **raw_cas**- cas number
+            * **raw_chem_name**- reported chemical name
+            * **report_funcuse**- functional use
         * document/table specific information- these fields should be populated for every single extracted chemical though it will likely be the same information
-            * data_document_id- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title. See the file *example_downloaded_register_records.csv* in the folder listed at the bottom of the page to see an example of the registered records file that you can download from Factotum.
-            * data_document_filename- this is the same filename that was on the uploaded registered records file. It can also be found on the downloaded registered records file along with the data_document_id.
-            * doc_date- date on the document
-            * raw_category- if document provides some type of classification. This is usually filled in with an empty string
-            * cat_code- fill in with empty string
-            * description_cpcat- fill in with empty string
-            * cpcat_code- fill in with empty string
-            * cpcat_sourcetype- fill in with empty string
+            * **data_document_id**- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title. See the file *example_downloaded_register_records.csv* in the folder listed at the bottom of the page to see an example of the registered records file that you can download from Factotum.
+            * **data_document_filename**- this is the same filename that was on the uploaded registered records file. It can also be found on the downloaded registered records file along with the data_document_id.
+            * **doc_date**- date on the document
+            * **raw_category**- if document provides some type of classification. This is usually filled in with an empty string
+            * **cat_code**- fill in with empty string
+            * **description_cpcat**- fill in with empty string
+            * **cpcat_code**- fill in with empty string
+            * **cpcat_sourcetype**- fill in with empty string
         * extracted text should be written to a csv file. You can write a single csv per table or have multiple tables in the same csv since individual chemicals are tied to the data_document_id and filename. See the file *example_extracted_text_to_upload.csv* in the folder listed at the bottom of the page for an example of what the csv might look like. Note that in the example cpcat_sourcetype is included, but this can be disregarded.
         * An example of a script can be found here: <https://github.com/HumanExposure/data_mgmt_scripts/blob/master/Danish%20CPS/DCPS_52.py> and more examples can be found here: <https://github.com/HumanExposure/data_mgmt_scripts>
 6. Upload the script to the GitHub repository located here: <https://github.com/HumanExposure/data_mgmt_scripts>. You can add the script to an existing folder if it is relevant, or create a new folder. When creating a new folder be sure to include a ReadMe. Send Kathie a link directly to the script and have her register it. You won't be able to proceed until this step has been completed.
