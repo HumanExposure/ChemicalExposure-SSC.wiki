@@ -11,7 +11,7 @@ lkoval 10/18/2019
 3. Within the data source, create a data group for each individual report from which you are extracting data. 
     * The title of the data group should be the title of the report or a concise descriptor if the title is long. 
     * Description and url are optional, but if you have pertinent information on the document, it is helpful to add it.
-    * Group type should be "chemical presence list".
+    * Group type should be **chemical presence list**.
     * Fill out the rest of the fields with appropriate information.
     * Fill out and upload the registered records file (template can be downloaded if needed). This should include a copy of the document for each table in the document you want to extract. For example, if a report has 5 tables that need to be extracted, the document should be listed in the registered records file 5 times and 5 copies of the document will need to exist wherever everything is being uploaded from.
         * A filename can't be repeated while uploading a single registered records file, so each instance of a repeated document will need to be differentiated somehow, usually by adding an additional number or letter to the end of the filename. This not only needs to be reflected in the filename field in the registered records file, but the actual copies of the documents should be renamed as well. In other words, there should be an identical one-to-one match between the filenames listed in the registered records file and the copies of the documents for uploading. 
