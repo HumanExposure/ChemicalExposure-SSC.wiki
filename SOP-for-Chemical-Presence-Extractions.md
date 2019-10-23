@@ -3,7 +3,7 @@ lkoval 10/18/2019
 1. Identify appropriate tables for extraction.  
     * Tables of chemicals that have been detected during sampling or testing.
     * Tables of chemicals that have been explicitly not detected during sampling or testing. An accompanying note should be added stating the table was for non-detects.
-    * For tables that are a mix of detects and non-detects, only extract the detects, and make a note that chemicals that were not detected were omitted from extraction.
+    * For tables that are a mix of detects and non-detects or below the limit of detection, only extract the detects, and make a note that chemicals that were not detected were omitted from extraction.
     * Some tables do not indicate chemical presence, but contain other information that we could potentially find useful such as functional use. These tables are a judgement call and can be valuable, but get a second opinion. Probably more often then not, we don't end up extracting these.  
     * **When in doubt, ask Kathie.**
 
