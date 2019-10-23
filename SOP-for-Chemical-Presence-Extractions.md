@@ -34,7 +34,7 @@ lkoval 10/18/2019
             * **data_document_id**- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title on the data group page. See the file *example_downloaded_register_records.csv* in the folder listed at the bottom of the page to see an example of the registered records file that you can download from Factotum.
             * **data_document_filename**- this is the same filename that was on the uploaded registered records file. It can also be found on the downloaded registered records file along with the data_document_id.
             * **doc_date**- date on the document
-            * **raw_category**- if document provides some type of classification. If this is not present, fill in with an empty string
+            * **raw_category**- if document (or specific table) provides some type of classification. If this is not present, fill in with an empty string
             * **cat_code**- fill in with empty string
             * **description_cpcat**- fill in with empty string
             * **cpcat_code**- fill in with empty string
