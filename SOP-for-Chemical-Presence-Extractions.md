@@ -4,7 +4,7 @@ lkoval 10/18/2019
     * Tables of chemicals that have been detected during sampling or testing. Even if a chemical is only detected in a single sample out of many, it is still considered to be detected. 
     * Tables of chemicals that have been explicitly not detected during sampling or testing. An accompanying note should be added stating the table was for non-detects.
     * For tables that are a mix of detects and non-detects or below the limit of detection, only extract the detects, and make a note that chemicals that were not detected were omitted from extraction.
-    * Some tables do not indicate chemical presence, but contain other information that we could potentially find useful such as functional use. These tables are a judgement call and can be valuable, but get a second opinion. Probably more often then not, we don't end up extracting these.  
+    * Some tables do not indicate chemical presence, but contain other information that we could potentially find useful such as functional use. These tables are a judgement call and can be valuable, but get a second opinion.  
     * **When in doubt, ask Kathie.**
 
 2. Navigate to the appropriate data source. If an appropriate data source does not exists, create one.
