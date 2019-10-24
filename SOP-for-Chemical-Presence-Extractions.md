@@ -29,7 +29,7 @@ lkoval 10/18/2019
         * chemical specific information. If one or more of the fields is not present, fill in with an empty string. Remove any extraneous symbols:
             * **raw_cas**- cas number
             * **raw_chem_name**- reported chemical name
-            * **report_funcuse**- functional use
+            * **report_funcuse**- stated functional use or other descriptor of what the chemical is.
         * document/table specific information- these fields should be populated for every single extracted chemical though it will likely be the same information
             * **data_document_id**- data_document_id in Factotum. This can be found on the downloaded registered records file after the registered records file has been uploaded or by hovering over the little blue document icon next to the title on the data group page. See the file *example_downloaded_register_records.csv* in the folder listed at the bottom of the page to see an example of the registered records file that you can download from Factotum.
             * **data_document_filename**- this is the same filename that was on the uploaded registered records file. It can also be found on the downloaded registered records file along with the data_document_id.
