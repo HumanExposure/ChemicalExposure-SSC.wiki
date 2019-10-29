@@ -31,7 +31,7 @@ This is the concentration if a single number is given. If a range is listed or n
 If concentration is given in a range, this is the upper limit. If a single number is given or no concentration is specified, this field should be blank
 
 ### Unit type
-The unit type listed for the concentration. In this drop down list, "percent" refers to weight percent, which is the most frequently used unit type. If a document just classifies the concentration as a percent and does not specify what that is in relation to, you can assume it is a weight percent and select "percent". If a value is given for the concentration but no units are specified, select "unknown" for unit type. If no concentration is given, leave the unit type as "---------". If a unit type is listed that is not on the drop down list yet, see Kathie Dionisio.
+The unit type listed for the concentration. In this drop down list, "percent" refers to weight percent, which is the most frequently used unit type. If a document just classifies the concentration as a percent and does not specify what that is in relation to, you can assume it is a weight percent and select "percent". If a value is given for the concentration but no units are specified, select "unknown" for unit type. If no concentration is given, leave the unit type as "---------". If a unit type is listed that is not on the drop down list yet, see Kathie Dionisio
 
 ### Ingredient rank
 The order the ingredient appears in in an ingredient list. For example, the first ingredient is 1, second is 2, etc. This should always be a digit. This can be left blank if there is not a clear order
@@ -41,6 +41,9 @@ The function an ingredient serves within a product (for example: fragrance, clea
 
 ### Weight fraction type
 Leave this as reported, even if concentration is left blank. The only time it should be listed as predicted is when a model is used to predict the weight fraction instead of using composition data from the document
+
+### Component
+This field is for if a document has multiple different components associated with it, and each component has its own ingredient section. For example, if there was an MSDS for a shampoo and conditioner combo pack, the ingredient data associated with the shampoo should all have shampoo listed as the component, and the ingredient data associated with the conditioner should all have conditioner listed as the component. This field is typically blank
 
 # Add products
 After all ingredients are extracted for a document, click the "ADD PRODUCT" button next to "Linked Products" on the left side of the page. This will navigate you to a new page to fill out product information. If multiple products are associated with a document, you can repeat this document as many times as needed. The fields are:
