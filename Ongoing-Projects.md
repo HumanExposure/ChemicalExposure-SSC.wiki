@@ -22,6 +22,6 @@ Assign attributes to Factotum products.
 Information about attribute assignment can be found at the bottom of the [SOP for categorizing products into PUCs](https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/SOP-for-categorizing-products-into-PUCs)
 
 # Walmart Data Extraction
-Manually extract data for the Walmart/CPCPdb documents. 
+Manually extract data for the Walmart - in CPDat group in the Walmart - CPCat; CPCPdb data source in Factotum. These documents already have extracted text associated with them. Correct any errors in the extracted data and create products for the documents. 
 
-For instructions, see the [Walmart data extraction ticket](https://github.com/HumanExposure/ChemicalExposure-SSC/issues/187)
+For instructions, see the [SOP for Composition Manual Extraction](https://github.com/HumanExposure/ChemicalExposure-SSC/wiki/SOP-for-Composition-Manual-Extraction)
