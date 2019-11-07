@@ -18,6 +18,7 @@ _Can list a specific suggestion for a new PUC, or an explanation of what types o
 - Add puc for child specific toothpaste
 - Add puc for Essential Oil specific (body, ingestion, air freshener) 
 - Add puc for personal care : Skin Whitener 
+- Add puc for Cleaning products and household care / laundry and fabric treatment / wrinkle releaser
 
 **Suggested edits to PUC definitions**  
 - Water based paints are also considered latex paints?
