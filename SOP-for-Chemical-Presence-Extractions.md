@@ -7,7 +7,7 @@ lkoval 10/18/2019
     * Some tables do not indicate chemical presence, but contain other information that we could potentially find useful such as functional use. These tables are a judgement call and can be valuable, but get a second opinion.  
     * **When in doubt, ask Kathie.**
 
-2. Navigate to the appropriate data source. If an appropriate data source does not exists, create one.
+2. Navigate to the appropriate data source. If an appropriate data source does not exist, create one.
 3. Within the data source, create a data group for each individual report from which you are extracting data. 
     * The title of the data group should be the title of the report or a concise descriptor if the title is long. 
     * Description and url are optional, but if you have pertinent information on the document, it is helpful to add it.
