@@ -2,7 +2,7 @@
 
 
 
-* The first 6-9 numbers are the "Company Prefix". They identify the specific company that created the product and is on every one of that company's products. This number is assigned to the company by GS1, which means that this number is unique to that company and that company only. 
+* The first 6-10 numbers are the "Company Prefix". They identify the specific company that created the product and is on every one of that company's products. This number is assigned to the company by GS1, which means that this number is unique to that company and that company only. 
 
 * The next set of numbers are the "product number" which identifies what item within the company it is. They are assigned by the company not GS1, so it is not standardized outside of that specific company. 
 
