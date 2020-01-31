@@ -12,13 +12,19 @@ For when all raw data is in the _raw_central_comp_ field and unit type is **perc
 **General Notes:**
 
 * All extra white space and unnecessary symbols, such as "%", are removed. 
-* All uninterpretable composition data, such as "1<3", are removed. 
+* All uninterpretable or illogical composition data, such as "1<3", are removed. 
 * All alphabetic strings are removed.
 * Make sure all final cleaned composition values are between 0-1. Sometimes there are errors on the original document that cause negative comp values and comp values that are greater than 1. Remove these case from the cleaned data set.
 
-**Example Cases** (updated 1/31/2020- lk)
-* When **min x**, **over x**,  etc. are found in the _raw_central_comp_ field, **x** is placed in _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **100** is placed in the _upper_wf_analysis_ field
-* When **max x**, **upto x**, **under x**, etc. are found in the _raw_central_comp_ field, **0** is placed in _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **x** is placed in the _upper_wf_analysis_ field
+**Example Cases** (updated 1/31/2020)
+* For **min x**, **over x**, **x+**, etc., **x** is placed in _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **100** is placed in the _upper_wf_analysis_ field
+* For **max x**, **upto x**, **under x**, etc., **0** is placed in _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **x** is placed in the _upper_wf_analysis_ field
 * When on the original document wf data takes the form of **x±y**, **x-y** is placed in the _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **x+y** is placed in the _upper_wf_analysis_ field
-* When **x to y** is found in the _raw_central_comp_ field, **x** is placed in the _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **y** is placed in the upper_wf_analysis_ field
+* For **x to y** or **>x-<y**, **x** is placed in the _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **y** is placed in the upper_wf_analysis_ field
 * When the comp value notes that the percentage is by weight (as opposed to volume or other criteria) such as **x by wt** or **x (wt/wt)**, **x** is placed in the appropriate field and the descriptors are removed.
+* For **>x-y**, **x** is placed in the _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **100** is placed in the upper_wf_analysis_ field
+* For **<x-y**, **0** is placed in the _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **y** is placed in the upper_wf_analysis_ field
+* For **approx x**, **about x**, **near x**, etc., an empty string is placed in both the _lower_wf_analysis_ and _upper_wf_analysis_ fields, and **x** is placed in the _central_wf_analysis_ field
+* Remove cases such as **x/y**. It is unclear whether this indicates a range of values or a point value as a fraction.
+* Remove cases such as **min.x** or **approx.x**. It is unclear whether this indicates **min. x** or **min .x** 
+* Unless x=0, remove cases like **x-<y**
