@@ -1,16 +1,19 @@
 lkoval
 
-file with the raw data has the columns: _extracted_text_id_, _ExtractedChemical_id_, _raw_cas_, _raw_chem_name_, _raw_min_comp_, _raw_central_comp_, _raw_max_comp_, and _unit_type__title_
+**_Purpose_**: To clean and standardize the format of raw composition data. Cleaned data are weight fractions scaled from 0-1.
 
-file with the cleaned data requires the columns: _ExtractedChemical_id_, _lower_wf_analysis_, _central_wf_analysis_, and _upper_wf_analysis_
+**_Raw Data Fields_**: _extracted_text_id_, _ExtractedChemical_id_, _raw_cas_, _raw_chem_name_, _raw_min_comp_, _raw_central_comp_, _raw_max_comp_, and _unit_type__title_
 
+**_Cleaned Data Fields_**: _ExtractedChemical_id_, _lower_wf_analysis_, _central_wf_analysis_, and _upper_wf_analysis_
+
+ 
 For when raw data has the _unit_type__title_ **percent**:
 
 * If composition data is a range in the format **x-y** and is in the _raw_central_comp_ column,  **x** is placed in the _lower_wf_analysis_ column, **y** is placed in the _upper_wf_analysis_ column, and an empty string is placed in the _central_wf_analysis_ column.
 * If composition data is in the format **<x** and is in the _raw_central_comp_ column, then **x** is placed in the _upper_wf_analysis_ column, **0** is placed in the _lower_wf_analysis_ column, and and empty string is placed in the _central_wf_analysis_ column.
 * If the composition data is in the format **>x** and is in the _raw_central_comp_ column, then **x** is placed in the _lower_wf_analysis_ column, **100** is placed in the _upper_wf_analysis_ column, and an empty string is placed in the _central_wf_analysis_ column.
 * If the composition data is a single number **x** in the _raw_central_comp_ column without any additional symbols, it is placed in the _central_wf_analysis_ column, and an empty string is placed in the _lower_wf_analysis_ column and the _upper_wf_analysis_ column.
-* If the single number **x** is in the _raw_min_comp_ column, the single number **y** is in the _raw_max_comp_ column, and **x<y**, then **x** is placed in the _lower_wf_analysis_ column, **y** is placed in the _upper_wf_analysis_ column, and and empty string is placed in the _cenrtal_wf_analysis_ column.     
+* If the single number **x** is in the _raw_min_comp_ column and the single number **y** is in the _raw_max_comp_ column, then **x** is placed in the _lower_wf_analysis_ column, **y** is placed in the _upper_wf_analysis_ column, and and empty string is placed in the _cenrtal_wf_analysis_ column.     
 * After being placed in the correct column, all numerical values are cast as floats, then each value is divided by 100.  
 
 **General Notes:**
@@ -18,7 +21,11 @@ For when raw data has the _unit_type__title_ **percent**:
 * All extra white space and unnecessary symbols, such as "%", are removed. 
 * All uninterpretable or illogical composition data, such as "1<3", are removed. 
 * All alphabetic strings are removed.
+* Factotum will not allow **0** as a value in the _central_wf_analysis_ field. You can remove these instances from the cleaned data set.
 * Make sure all final cleaned composition values are between 0-1. Sometimes there are errors on the original document that cause negative comp values and comp values that are greater than 1. Remove these case from the cleaned data set.
+* If the cleaned data are in the _lower_wf_analysis_ and _upper_wf_analysis_ fields, make sure the value in the _lower_ field is less than the value in the _upper_ field. Sometimes there are errors on the original document. Remove these case from the cleaned data set.
+* Regardless of the process used to clean the data, make sure the _ExtractedChemical_id_ is maintained for each chemical that has its composition data cleaned. This is how the cleaned data is matched to the correct chemical when uploaded to Factotum.
+
 
 **Example Cases** 
 * For **min x**, **over x**, **x+**, etc., **x** is placed in _lower_wf_analysis_ field, an empty string is placed in the _central_wf_analysis_ field, and **100** is placed in the _upper_wf_analysis_ field
