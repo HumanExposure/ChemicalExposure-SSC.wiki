@@ -6,6 +6,11 @@ lkoval
 
 **_Cleaned Data Fields_**: _ExtractedChemical_id_, _lower_wf_analysis_, _central_wf_analysis_, and _upper_wf_analysis_
 
+**Note**: We are only concerned with raw data that have a _unit_type__title_ of either **percent** (make sure it is by weight, not volume) or **weight fraction**. Any data with another _unit_type__title_, including blanks, can be omitted from cleaning. It isn't uncommon to have multiple units in a single file in which case just filter the data to only include chemicals whose compositions are **percent** and/or **weight fraction**. Cleaned data are uploaded by _ExtractedChemical_id_.
+
+For when raw data has the _unit_type__title_ **weight fraction**:
+* Immediately double check this!! In the past, we've discovered errors were percentages, particularly small percentages, were listed as weight fractions during extraction. This occurs more often then I've witnessed composition data actually be reported as weight fractions on the original document. If the composition data truly are weight fractions scaled from 0-1, then the data can simply be translated to the appropriate **Cleaned Data** column.
+* The rest of this SOP generally applies to _unit_type__title_ **percent**.
  
 For when raw data has the _unit_type__title_ **percent**:
 
