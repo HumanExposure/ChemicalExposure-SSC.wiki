@@ -14,7 +14,7 @@ For when raw data has the _unit_type__title_ **percent**:
 * If the composition data is in the format **>x** and is in the _raw_central_comp_ column, then **x** is placed in the _lower_wf_analysis_ column, **100** is placed in the _upper_wf_analysis_ column, and an empty string is placed in the _central_wf_analysis_ column.
 * If the composition data is a single number **x** in the _raw_central_comp_ column without any additional symbols, it is placed in the _central_wf_analysis_ column, and an empty string is placed in the _lower_wf_analysis_ column and the _upper_wf_analysis_ column.
 * If the single number **x** is in the _raw_min_comp_ column and the single number **y** is in the _raw_max_comp_ column, then **x** is placed in the _lower_wf_analysis_ column, **y** is placed in the _upper_wf_analysis_ column, and and empty string is placed in the _cenrtal_wf_analysis_ column.     
-* After being placed in the correct column, all numerical values are cast as floats, then each value is divided by 100.  
+* After being placed in the correct column, values are divided by 100 to obtain the weight fraction.  
 
 **General Notes:**
 
