@@ -2,9 +2,9 @@ lkoval
 
 **_Purpose_**: To clean and standardize the format of raw composition data. Cleaned data are weight fractions scaled from 0-1.
 
-**_Raw Data Fields_**: _extracted_text_id_, _ExtractedChemical_id_, _raw_cas_, _raw_chem_name_, _raw_min_comp_, _raw_central_comp_, _raw_max_comp_, and _unit_type__title_
+**_Raw Data Fields_** (downloaded file to clean): _extracted_text_id_, _ExtractedChemical_id_, _raw_cas_, _raw_chem_name_, _raw_min_comp_, _raw_central_comp_, _raw_max_comp_, and _unit_type__title_
 
-**_Cleaned Data Fields_**: _ExtractedChemical_id_, _lower_wf_analysis_, _central_wf_analysis_, and _upper_wf_analysis_
+**_Cleaned Data Fields_** (cleaned file to upload): _ExtractedChemical_id_, _lower_wf_analysis_, _central_wf_analysis_, and _upper_wf_analysis_
 
 **Note**: The raw data can be downloaded from the data group page as "Raw composition records". Since the records are for the group as a whole, it is good practice to make sure that QA is complete and looks sufficient for all extraction scripts that were used to extract data for the group. Determining what qualifies as sufficient is subjective; when in doubt, ask Kathie. We are only concerned with raw data that have a _unit_type__title_ of either **percent** (make sure it is by weight, not volume) or **weight fraction**. Any data with another _unit_type__title_, including blanks, can be omitted from cleaning. It isn't uncommon to have multiple units in a single file in which case just filter the data to only include chemicals whose compositions are **percent** and/or **weight fraction**. Cleaned data are uploaded by _ExtractedChemical_id_.
 
