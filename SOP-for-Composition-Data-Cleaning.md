@@ -32,6 +32,7 @@ For when raw data has the _unit_type__title_ **percent**:
 * Make sure all final cleaned composition values are between 0-1. Sometimes there are errors on the original document that cause negative comp values and comp values that are greater than 1. Remove these case from the cleaned data set.
 * If the cleaned data are in the _lower_wf_analysis_ and _upper_wf_analysis_ fields, make sure the value in the _lower_ field is less than the value in the _upper_ field. Sometimes there are errors on the original document. Remove these case from the cleaned data set.
 * Regardless of the process used to clean the data, make sure the _ExtractedChemical_id_ is maintained for each chemical that has its composition data cleaned. This is how the cleaned data is matched to the correct chemical when uploaded to Factotum.
+* Often when converting numerical strings to floats, Python will return a value with many decimal places, frequently trailing zeros that aren't present on the original document. Factotum won't accept all these decimals so if you experience this, you need to round off the final wf data. I usually round off at 10 digits since I have yet to come across raw composition data that extends to this many decimal places. 
 
 
 **Example Cases** 
