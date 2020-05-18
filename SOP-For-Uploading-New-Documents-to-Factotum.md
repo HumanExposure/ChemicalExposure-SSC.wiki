@@ -73,5 +73,7 @@ This is a csv with a row for each document being uploaded. You can download a te
   * EPA registration number
   * This primarily applies to documents about specific pesticides or disinfectants, and will typically be blank for other documents.
 
+Save the csv, press the Choose File button at the bottom of the page in Factotum and select the csv, and then press submit to create the group.
+
 # 3. Match documents
 Navigate to the newly-created group. Click on the Document tab in the box in the middle of the page. Select the folder where the documents are located and press submit. If there are more than 600 documents in the folder, you will have to split the folder up and match the documents in folders with fewer than 600 documents. You can create multiple folders and match the documents in batches if necessary. 
