@@ -81,9 +81,6 @@ To manually extract information from a HHE report to find and prioritize specifi
 - Different chemicals can be tested in different locations
 - Do not need to include the number of facilities evaluated (sometimes there are more than one)	
 
-**Prod name**
-- Product that is manufactured
-
 **Doc date** 
  - The date the report was published
 - Usually on the title page
