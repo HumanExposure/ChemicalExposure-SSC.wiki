@@ -11,7 +11,7 @@ lkoval
 Example cleaning scripts can be found [here](https://github.com/HumanExposure/data_mgmt_scripts/tree/master/composition%20cleaning%20scripts)
 
 For when raw data has the _unit_type__title_ **weight fraction**:
-* Immediately double check this!! In the past, we've discovered errors were percentages, particularly small percentages, were listed as weight fractions during extraction. This occurs more often then I've witnessed composition data actually be reported as weight fractions on the original document. If the composition data truly are weight fractions scaled from 0-1, then the data can simply be translated to the appropriate **Cleaned Data** column.
+* Immediately double check this!! In the past, we've discovered errors where percentages, particularly small percentages, were listed as weight fractions during extraction. This occurs more often then I've witnessed composition data actually be reported as weight fractions on the original document. If the composition data truly are weight fractions scaled from 0-1, then the data can simply be translated to the appropriate **Cleaned Data** column.
 * The rest of this SOP generally applies to _unit_type__title_ **percent**.
  
 For when raw data has the _unit_type__title_ **percent**:
