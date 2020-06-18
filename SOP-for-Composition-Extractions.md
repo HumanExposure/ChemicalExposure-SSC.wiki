@@ -52,8 +52,8 @@ Write a script that generates a csv with the following columns:
 | 5 | psi | pound per square inch |
 | 6 | volume | unit is a measure of volume |
 | 7 | nCi |  |
-| 8 | mg per m3 |  |
-| 9 | g per m3 |  |
+| 8 | mg per m3 | milligrams per cubic meter |
+| 9 | g per m3 | grams per cubic meter |
 | 10 | Iron (Fe) by 3 |  |
 | 11 | MPN/g TS |  |
 | 12 | gm |  |
