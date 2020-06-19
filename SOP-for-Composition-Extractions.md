@@ -41,7 +41,7 @@ Write a script that generates a csv with the following columns:
   * If concentration is given in a range, this is the upper limit. If a single number is given or no concentration is specified, this field should be blank
 
 * unit_type
-  * A code for the unit type listed for the concentration. This will either be a number corresponding to a specific unit type, or blank if there is no concentration specified. See the table below for a list of the unit type options and their codes
+  * A code for the unit type listed for the concentration. This will either be a number corresponding to a specific unit type, or blank if there is no concentration specified. See the table below for a list of the unit type options and their codes. Unit type codes can also be found in the database in the table dashboard_unittype .
 
 | Code | Unit type | Description |
 | :---: | :----: | :---: |
@@ -51,11 +51,11 @@ Write a script that generates a csv with the following columns:
 | 4 | ppm | parts-per-million |
 | 5 | psi | pound per square inch |
 | 6 | volume | unit is a measure of volume |
-| 7 | nCi |  |
+| 7 | nCi | Nanocurie |
 | 8 | mg per m3 | milligrams per cubic meter |
 | 9 | g per m3 | grams per cubic meter |
-| 10 | Iron (Fe) by 3 |  |
-| 11 | MPN/g TS |  |
+| 10 | Iron (Fe) by 3 | used exclusively in data document 268481 |
+| 11 | MPN/g TS | used exclusively in data document 268481 |
 | 12 | gm |  |
 | 13 | mol percent | percent by moles |
 | 14 | percent volume | percent by volume |
